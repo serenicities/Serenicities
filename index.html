@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Serenicities</title>
+  <meta name="description" content="A gentle space for serenity, creativity, and soul." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">✶</span> Serenicities
+      </a>
+      <nav class="nav">
+        <a href="about.html">About</a>
+        <a href="inspiration.html">Inspiration</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="workshops.html">Workshops</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <h1>Serenicities</h1>
+      <p class="subtitle">A gentle space for serenity, creativity, and soul.</p>
+      <a class="btn" href="inspiration.html">Read Inspiration</a>
+    </div>
+  </section>
+
+  <section class="features container">
+    <article class="card">
+      <h3>Inspiration</h3>
+      <p>Soft reflections on energy, rhythm, and everyday magic.</p>
+      <a class="link" href="inspiration.html">Explore the writings →</a>
+    </article>
+    <article class="card">
+      <h3>Portfolio</h3>
+      <p>Photography and visual stories grounded in nature and soul.</p>
+      <a class="link" href="portfolio.html">View the work →</a>
+    </article>
+    <article class="card">
+      <h3>Workshops</h3>
+      <p>Gentle gatherings, creative rituals, and courses to deepen.</p>
+      <a class="link" href="workshops.html">See offerings →</a>
+    </article>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Serenicities • A quiet place to breathe.</p>
+    </div>
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+  </footer>
+
+</body>
+</html>
